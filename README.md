@@ -12,6 +12,6 @@
 10. Section 7.3 / Section 7.7 – Error Handling and Language Requirements - What should the system do when no appointment slots are available, a network failure occurs, an incorrect mobile number is entered, or a double booking is detected? Also, should the first release support both Hindi and English, or will simple English with Hindi-friendly wording be sufficient?
 11. Section 6 / Section 7.4 / Section 11 / Section 14 – Additional Booking Requirements and Clinic Timings - When an appointment is booked for a child or parent, what details should be recorded for the person making the booking and the patient attending the appointment? What appointment duration should be followed for visiting specialists? Also, please confirm the names of the three clinics operating on Sunday mornings and the respective working hours of their doctors.
 12. Section 16 – BRD Approval - Please confirm whether the BRD has been formally reviewed and approved. If approved, kindly complete the acceptance section with the authorized signatory's name, signature, and approval date.
-Note: The above points require client confirmation so that the agreed business rules can be incorporated into the BRD before final approval.
+
 
 
